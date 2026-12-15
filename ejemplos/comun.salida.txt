@@ -1,0 +1,29 @@
+=== PLANIFICADOR FCFS ===
+Numero de procesos (1-10): 
+Ingrese los procesos en orden de llegada.
+
+Proceso 1
+Nombre: Tiempo de llegada: Rafaga de CPU: 
+Proceso 2
+Nombre: Tiempo de llegada: Rafaga de CPU: 
+Proceso 3
+Nombre: Tiempo de llegada: Rafaga de CPU: 
+Proceso 4
+Nombre: Tiempo de llegada: Rafaga de CPU: 
+Proceso 5
+Nombre: Tiempo de llegada: Rafaga de CPU: 
+=== DIAGRAMA DE GANTT ===
+P1[0-6] P2[6-8] P3[8-16] P4[16-19] P5[19-23] 
+
+=== TABLA DE RESULTADOS ===
+Proceso     Llegada   Rafaga      Fin   Retorno     Espera  Respuesta
+P1                0        6        6         6          0          0
+P2                2        2        8         6          4          4
+P3                3        8       16        13          5          5
+P4                5        3       19        14         11         11
+P5                7        4       23        16         12         12
+
+=== PROMEDIOS ===
+Espera promedio: 6.40
+Retorno promedio: 11.00
+Respuesta promedio: 6.40
